@@ -1,0 +1,13 @@
+{
+  "name": "word-article-generator",
+  "version": "1.0.0",
+  "description": "英语单词文章生成器",
+  "scripts": {
+    "start": "cd server && npm start",
+    "build": "cd client && npm run build",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
